@@ -98,9 +98,6 @@
   <img src="https://streak-stats.demolab.com?user=ShaheerKhanDev1&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/8b5cf6/ShaheerKhanDev1" alt="Contribution graph" />
-</div>
 
 ## 🐍 Contribution Snake
 
