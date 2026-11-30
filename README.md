@@ -513,8 +513,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShaheerKhanDev1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanDev1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShaheerKhanDev1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&rank_icon=github&cache_seconds=86400" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerKhanDev1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&langs_count=8&cache_seconds=86400" alt="Top languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=ShaheerKhanDev1&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee" alt="GitHub streak" />
 </div>
